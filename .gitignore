@@ -1,0 +1,61 @@
+# Build outputs
+/target/
+/website/dist/
+/dist/
+/build/
+*.tsbuildinfo
+
+# Node
+node_modules/
+.pnpm-store/
+.vite/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Rust local tooling
+**/*.rs.bk
+# Keep Cargo.lock and pnpm-lock.yaml committed; do not ignore lockfiles.
+# Ignore local rust toolchain overrides only if intentionally not pinned
+# (rust-toolchain.toml is committed when created).
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+id_ecdsa*
+*.messh-vault
+*.mvh
+
+# Local messh data / portable mode
+.messh/
+.messh-home/
+
+# Playwright / test artifacts
+/playwright-report/
+/test-results/
+/coverage/
+*.lcov
+
+# Tauri build output
+/apps/desktop/src-tauri/target/
+/apps/desktop/src-tauri/gen/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*~
+
+# Temporary files
+*.tmp
+*.bak
